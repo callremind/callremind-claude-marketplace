@@ -36,7 +36,7 @@ Default to Malay (`ms_*`) for Malaysian numbers. For other languages use the wor
 ## What you can do
 - **One-way reminder call** — phone + message + **voice** (required). Call `suggestVoice({ text })` to get the best voice for the language, or `listNotificationVoices({})` to browse; fallback for non-MCP callers is Kokoro `af_heart`. The portal's "instant" and "quick" call are the same one-way action — not two different MCP tools.
 - **Schedule** — plan a reminder call for a future time.
-- **Voices** — list, sample and preview voices (`listNotificationVoices`, `previewVoiceSample`, `previewNotificationVoice`), or ask `suggestVoice` for a provider list in any language.
+- **Voices** — list, sample and preview voices (`listNotificationVoices`, `previewVoiceSample`, `previewNotificationVoice`); each voice row includes its code (e.g. `kt_de_diana`), language code and `sample_url` so the assistant can describe it with a playable clip.
 - **Agents** — list/create/update AI agents and their voices.
 - **Leads** — add/list contacts/leads.
 - **Webhooks** — configure call events → your endpoint.
