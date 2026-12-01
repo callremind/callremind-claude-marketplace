@@ -34,7 +34,7 @@ arbitrary text.
 Default to Malay (`ms_*`) for Malaysian numbers. For other languages use the worker voice for that language (`kt_de_…`, `ar_nf2`), not an English voice. If no natural voice exists for a language, CallRemind falls back to eSpeak (correct pronunciation, robotic) rather than reading it in English.
 
 ## What you can do
-- **One-way reminder call** — phone + message; the message language is detected and the best local voice is chosen automatically (`sendNotificationCall`). The portal's "instant" and "quick" call are the same one-way action — not two different MCP tools.
+- **One-way reminder call** — phone + message + **voice** (required). Call `suggestVoice({ text })` to get the best voice for the language, or `listNotificationVoices({})` to browse; fallback for non-MCP callers is Kokoro `af_heart`. The portal's "instant" and "quick" call are the same one-way action — not two different MCP tools.
 - **Schedule** — plan a reminder call for a future time.
 - **Voices** — list, sample and preview voices (`listNotificationVoices`, `previewVoiceSample`, `previewNotificationVoice`), or ask `suggestVoice` for a provider list in any language.
 - **Agents** — list/create/update AI agents and their voices.
