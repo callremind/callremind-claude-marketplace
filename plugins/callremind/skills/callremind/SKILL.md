@@ -1,5 +1,5 @@
 ---
-description: Guide to using CallRemind from Claude Code — make automated AI voice calls, schedule reminders, and manage agents, leads, and notifications.
+description: Guide to using CallRemind from Claude Code — make automated AI voice calls in English or Malay, schedule reminders, preview voices, and manage agents, leads, and notifications.
 ---
 
 # CallRemind
@@ -11,12 +11,29 @@ on your CallRemind account after you sign in.
 ## Quick start
 - Ask Claude: *"Call my customer at +60123456789 and remind them about their appointment tomorrow."*
 - Ask Claude: *"Schedule a reminder call for this Thursday 10am."*
-- Ask Claude: *"Send a quick one-way reminder to +60123456789."* (uses Kokoro voice)
+- Ask Claude: *"Send a quick one-way reminder to +60123456789 in Malay using ms_elena."*
+- Ask Claude: *"Play me a sample of ms_yati."*
+
+## Voices
+Use `listNotificationVoices` to list them and `previewVoiceSample` to hear a cached sample
+before calling. `previewNotificationVoice` synthesizes arbitrary text.
+
+- **Kecil (Malay, local)** — `ms_yati`, `ms_nicole`, `ms_firdaus`, `ms_michael`
+- **Kucing (Malay, local)** — `ms_elena`, `ms_eda`, `ms_gita`, `ms_seri`, `ms_omar`,
+  `ms_danial`, `ms_arif`, `ms_gary`, plus `_expression` variants (e.g. `ms_elena_expression`)
+- **Kokoro (English)** — `af_heart`, `am_adam`, `bf_emma`, ...
+- **Kitten (multilingual)** — `kt_<lang>_<voice>` (English, German, Russian, Hindi, Spanish, French, Italian, Portuguese, Japanese, Korean, Dutch, Danish, Swedish, Finnish, Turkish, Swahili)
+- **Supertonic (multilingual)** — `st_<lang>_<style>` (31 languages incl. Arabic, Polish, Russian, German, Hindi, Indonesian, Vietnamese)
+- **Piper (Indonesian)** — `id_ID-news_tts-medium`
+- **Edge** — 300+ locales (network, rate-limited; not the default)
+
+Default to Malay (`ms_*`) for Malaysian numbers. For other languages use the worker voice for that language (`kt_de_…`, `st_pl_…`), not an English voice. If no natural voice exists for a language, CallRemind falls back to eSpeak (correct pronunciation, robotic) rather than reading it in English.
 
 ## What you can do
-- **Instant call** — one-way voice call to any number (Edge/Kokoro TTS).
+- **Instant call** — one-way voice call to any number (Malay, Kitten/Supertonic multilingual, Kokoro, Edge).
 - **Quick call** — one-way notification, only a phone + message needed.
 - **Schedule** — plan a reminder call for a future time.
+- **Voices** — list, sample and preview voices (`listNotificationVoices`, `previewVoiceSample`, `previewNotificationVoice`).
 - **Agents** — list/create/update AI agents and their voices.
 - **Leads** — add/list contacts/leads.
 - **Voice clones** — list/create clones.
@@ -27,4 +44,5 @@ on your CallRemind account after you sign in.
 ## Notes
 - Sign in with your CallRemind account (email OTP, GitHub, or Google). A new account gets RM2 free credit.
 - Messages are auto-checked for inappropriate language before they are spoken.
+- Malay voices run locally on CallRemind's servers; other languages use Edge/Kokoro.
 - Every action also maps to a REST API at `https://api.callremind.my/v1`.

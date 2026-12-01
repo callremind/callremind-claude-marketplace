@@ -1,8 +1,8 @@
 {
   "name": "callremind",
   "displayName": "CallRemind",
-  "description": "Send non-interactive phone-call notifications and reminders through CallRemind.",
-  "version": "1.0.1",
+  "description": "Send non-interactive phone-call notifications and reminders through CallRemind, in English or Malay.",
+  "version": "1.0.2",
   "author": {
     "name": "CallRemind",
     "email": "noreply@callremind.my",
@@ -12,5 +12,5 @@
   "icon": "./logo.png",
   "homepage": "https://mcp.callremind.my",
   "repository": "https://github.com/callremind/callremind-claude-marketplace",
-  "keywords": ["callremind", "phone-call-notification", "phone-call-reminder", "voice-reminder", "appointment-reminder", "outbound-call", "non-interactive", "notifications"]
+  "keywords": ["callremind", "phone-call-notification", "phone-call-reminder", "voice-reminder", "appointment-reminder", "outbound-call", "non-interactive", "notifications", "malay-voice", "kucing-tts"]
 }

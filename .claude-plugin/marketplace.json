@@ -1,7 +1,7 @@
 {
   "name": "callremind",
-  "description": "CallRemind — send non-interactive phone-call notifications and reminders from Claude Code.",
-  "version": "1.0.1",
+  "description": "CallRemind — send non-interactive phone-call notifications and reminders from Claude Code, in English or Malay.",
+  "version": "1.0.2",
   "owner": {
     "name": "CallRemind",
     "email": "noreply@callremind.my",
@@ -12,8 +12,8 @@
       "name": "callremind",
       "displayName": "CallRemind",
       "source": "./plugins/callremind",
-      "description": "Send non-interactive phone-call notifications and reminders through CallRemind.",
-      "version": "1.0.1",
+      "description": "Send non-interactive phone-call notifications and reminders through CallRemind, in English or Malay.",
+      "version": "1.0.2",
       "author": {
         "name": "CallRemind",
         "email": "noreply@callremind.my",
@@ -21,7 +21,7 @@
       },
       "license": "MIT",
       "icon": "./logo.png",
-      "keywords": ["callremind", "phone-call-notification", "phone-call-reminder", "voice-reminder", "appointment-reminder", "outbound-call", "non-interactive", "notifications"],
+      "keywords": ["callremind", "phone-call-notification", "phone-call-reminder", "voice-reminder", "appointment-reminder", "outbound-call", "non-interactive", "notifications", "malay-voice", "kucing-tts"],
       "category": "productivity",
       "tags": ["phone-call-notifications", "phone-call-reminders", "voice-reminders", "appointment-reminders", "non-interactive", "outbound-calls"]
     }

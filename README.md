@@ -18,7 +18,7 @@ git push -u origin main
 ## Install (for end users)
 
 ```bash
-/plugin marketplace add callremind/claude-plugin-marketplace
+/plugin marketplace add callremind/callremind-claude-marketplace
 /plugin install callremind@callremind
 ```
 
