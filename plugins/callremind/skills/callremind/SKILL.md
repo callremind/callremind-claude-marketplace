@@ -15,8 +15,9 @@ on your CallRemind account after you sign in.
 - Ask Claude: *"Play me a sample of ms_yati."*
 
 ## Voices
-Use `listNotificationVoices` to list them and `previewVoiceSample` to hear a cached sample
-before calling. `previewNotificationVoice` synthesizes arbitrary text.
+Use `listNotificationVoices` to see them and `previewVoiceSample` to hear a cached
+sample in the voice's own language ("Hey! How are you? I'm good, thanks.").
+`previewNotificationVoice` synthesizes arbitrary text.
 
 - **Kecil (Malay, local)** — `ms_yati`, `ms_nicole`, `ms_firdaus`, `ms_michael`
 - **Kucing (Malay, local)** — `ms_elena`, `ms_eda`, `ms_gita`, `ms_seri`, `ms_omar`,
