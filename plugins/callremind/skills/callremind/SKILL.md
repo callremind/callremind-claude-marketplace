@@ -23,11 +23,11 @@ before calling. `previewNotificationVoice` synthesizes arbitrary text.
   `ms_danial`, `ms_arif`, `ms_gary`, plus `_expression` variants (e.g. `ms_elena_expression`)
 - **Kokoro (English)** — `af_heart`, `am_adam`, `bf_emma`, ...
 - **Kitten (multilingual)** — `kt_<lang>_<voice>` (English, German, Russian, Hindi, Spanish, French, Italian, Portuguese, Japanese, Korean, Dutch, Danish, Swedish, Finnish, Turkish, Swahili)
-- **Supertonic (multilingual)** — `st_<lang>_<style>` (31 languages incl. Arabic, Polish, Russian, German, Hindi, Indonesian, Vietnamese)
+- **Tiny Voca Arabic (MSA)** — `ar_a000`, `ar_am6`, `ar_nf2`, `ar_nm2`, `ar_sf1`, `ar_sm3`, `ar_pf4`, `ar_pm2`
 - **Piper (Indonesian)** — `id_ID-news_tts-medium`
 - **Edge** — 300+ locales (network, rate-limited; not the default)
 
-Default to Malay (`ms_*`) for Malaysian numbers. For other languages use the worker voice for that language (`kt_de_…`, `st_pl_…`), not an English voice. If no natural voice exists for a language, CallRemind falls back to eSpeak (correct pronunciation, robotic) rather than reading it in English.
+Default to Malay (`ms_*`) for Malaysian numbers. For other languages use the worker voice for that language (`kt_de_…`, `ar_nf2`), not an English voice. If no natural voice exists for a language, CallRemind falls back to eSpeak (correct pronunciation, robotic) rather than reading it in English.
 
 ## What you can do
 - **Instant call** — one-way voice call to any number (Malay, Kitten/Supertonic multilingual, Kokoro, Edge).
