@@ -17,7 +17,10 @@ on your CallRemind account after you sign in.
 ## Voices
 Use `listNotificationVoices` to see them and `previewVoiceSample` to hear a cached
 sample in the voice's own language ("Hey! How are you? I'm good, thanks.").
-`previewNotificationVoice` synthesizes arbitrary text.
+`suggestVoice({ text })` detects the reminder's language and returns a recommended
+voice plus a provider list; pass no voice to `sendNotificationCall` and it will
+pick the best local voice automatically. `previewNotificationVoice` synthesizes
+arbitrary text.
 
 - **Kecil (Malay, local)** — `ms_yati`, `ms_nicole`, `ms_firdaus`, `ms_michael`
 - **Kucing (Malay, local)** — `ms_elena`, `ms_eda`, `ms_gita`, `ms_seri`, `ms_omar`,
