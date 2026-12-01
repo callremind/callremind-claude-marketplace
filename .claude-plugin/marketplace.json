@@ -1,7 +1,7 @@
 ﻿{
   "name": "callremind",
   "description": "CallRemind â€” send non-interactive phone-call notifications and reminders from Claude Code, in English or Malay.",
-  "version": "1.0.9",
+  "version": "1.1.0",
   "owner": {
     "name": "CallRemind",
     "email": "noreply@callremind.my",
@@ -13,7 +13,7 @@
       "displayName": "CallRemind",
       "source": "./plugins/callremind",
       "description": "Send non-interactive phone-call notifications and reminders through CallRemind, in English or Malay.",
-      "version": "1.0.9",
+      "version": "1.1.0",
       "author": {
         "name": "CallRemind",
         "email": "noreply@callremind.my",
@@ -27,6 +27,7 @@
     }
   ]
 }
+
 
 
 
