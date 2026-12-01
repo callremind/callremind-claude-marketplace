@@ -34,13 +34,11 @@ arbitrary text.
 Default to Malay (`ms_*`) for Malaysian numbers. For other languages use the worker voice for that language (`kt_de_…`, `ar_nf2`), not an English voice. If no natural voice exists for a language, CallRemind falls back to eSpeak (correct pronunciation, robotic) rather than reading it in English.
 
 ## What you can do
-- **Instant call** — one-way voice call to any number (Malay, Kitten/Supertonic multilingual, Kokoro, Edge).
-- **Quick call** — one-way notification, only a phone + message needed.
+- **One-way reminder call** — phone + message; the message language is detected and the best local voice is chosen automatically (`sendNotificationCall`). The portal's "instant" and "quick" call are the same one-way action — not two different MCP tools.
 - **Schedule** — plan a reminder call for a future time.
-- **Voices** — list, sample and preview voices (`listNotificationVoices`, `previewVoiceSample`, `previewNotificationVoice`).
+- **Voices** — list, sample and preview voices (`listNotificationVoices`, `previewVoiceSample`, `previewNotificationVoice`), or ask `suggestVoice` for a provider list in any language.
 - **Agents** — list/create/update AI agents and their voices.
 - **Leads** — add/list contacts/leads.
-- **Voice clones** — list/create clones.
 - **Webhooks** — configure call events → your endpoint.
 - **CEMAS** — emergency/notification callback destination + WhatsApp.
 - **Reports & logs** — call analytics and history.
@@ -48,5 +46,5 @@ Default to Malay (`ms_*`) for Malaysian numbers. For other languages use the wor
 ## Notes
 - Sign in with your CallRemind account (email OTP, GitHub, or Google). A new account gets RM2 free credit.
 - Messages are auto-checked for inappropriate language before they are spoken.
-- Malay voices run locally on CallRemind's servers; other languages use Edge/Kokoro.
+- Malay, Arabic and multilingual voices run locally on CallRemind's servers; Edge is network-based and rate-limited, so it is not the default.
 - Every action also maps to a REST API at `https://api.callremind.my/v1`.
